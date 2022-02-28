@@ -29,6 +29,7 @@ rc-update del hwclock boot
 ## ToDo network
 ## ToDo swclock
 ## ToDo update
+## ToDo add user
 
 References:
 https://wiki.gentoo.org/wiki/Raspberry_Pi/Quick_Install_Guide
