@@ -1,4 +1,4 @@
-Some configurations need to be done.
+Some configurations need to be done on the rpi side after booting.
 
 trim the sd card
 ```
