@@ -56,7 +56,7 @@ set date in format MMDDhhmmYYYY
 ```
 date 022818202022
 ```
-install ntp and let it start on boot
+## ToDo install ntp and let it start on boot
 ```
 emerge --ask ntp
 rc-update add ntp-client default
