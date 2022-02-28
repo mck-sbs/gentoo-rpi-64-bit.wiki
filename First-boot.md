@@ -81,7 +81,7 @@ emerge -auDN @world
 ## add user
 add user (here mck) and set a password
 ```
-useradd -m -G users,wheel,video,audio,usb -m -s /bin/bash mck
+useradd -m -G users,wheel,video,audio,usb -s /bin/bash mck
 passwd mck
 ```
 
