@@ -78,7 +78,7 @@ update your system with
 emerge --sync
 emerge -auDN @world
 ```
-## ToDo add user
+## add user
 add user (here mck) and set a password
 ```
 useradd -m -G users,wheel,video,audio,usb -s /bin/bash mck
