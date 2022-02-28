@@ -13,7 +13,7 @@ edit /etc/locale.gen with nan and set locales
 ```
 de_DE ISO-8859-1
 de_DE@euro ISO-8859-15
-de_de.UTF-8 UTF-8
+de_DE.UTF-8 UTF-8
 ```
 after that run
 
