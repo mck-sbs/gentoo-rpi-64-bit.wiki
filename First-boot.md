@@ -46,7 +46,7 @@ now you shpuld able to ping
 ping -c 3 8.8.8.8
 ```
 
-## time settings
+## ToDo time settings
 remove hw clock (rpi hasn't got a hw clock)
 ```
 rc-update add swclock boot
