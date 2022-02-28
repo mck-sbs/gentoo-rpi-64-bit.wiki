@@ -20,14 +20,47 @@ after that run
 ```
 locale-gen
 ```
-
-remove hw clock (rpi hasn't got a hw clock)
-
+## network
 ```
+cd /etc/init.d/
+ln -sv net.lo net.eth0
+```
+edit /etc/conf.d/net and set a static IP address (no dhcp installed yet)
+```
+config_etho="192.168.0.11/24"
+routes_eth0="default via 192.168.0.1"
+```
+restart the interface
+```
+ifconfig eth0 down
+ifconfig eth0 up
+```
+start the service
+```
+rc-service net.eth0 start
+rc-update add net.eth0 boot
+```
+
+now you shpuld able to ping
+```
+ping -c 3 8.8.8.8
+```
+
+## time settings
+remove hw clock (rpi hasn't got a hw clock)
+```
+rc-update add swclock boot
 rc-update del hwclock boot
 ```
-## ToDo network
-## ToDo swclock
+set date in format MMDDhhmmYYYY
+```
+date 022818202022
+```
+install ntp and let it start on boot
+```
+emerge --ask ntp
+rc-update add ntp-client default
+```
 ## ToDo update
 ## ToDo add user
 
