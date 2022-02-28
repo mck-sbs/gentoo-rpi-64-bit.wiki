@@ -1,6 +1,34 @@
 Some configurations need to be done.
 
+trim the sd card
+```
+fstrim -av
+```
+set root password
+```
+passwd
+```
 
+edit /etc/locale.gen with nan and set locales
+```
+de_DE ISO-8859-1
+de_DE@euro ISO-8859-15
+de_de.UTF-8 UTF-8
+```
+after that run
+
+```
+locale-gen
+```
+
+remove hw clock (rpi hasn't got a hw clock)
+
+```
+rc-update del hwclock boot
+```
+## ToDo network
+## ToDo swclock
+## ToDo update
 
 References:
 https://wiki.gentoo.org/wiki/Raspberry_Pi/Quick_Install_Guide
