@@ -1,11 +1,12 @@
 Some configurations need to be done on the rpi side after booting.
 
-## password and locale
-
 trim the sd card
 ```
 fstrim -av
 ```
+
+## password and locale
+
 set root password
 ```
 passwd
