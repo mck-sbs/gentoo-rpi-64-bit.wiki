@@ -12,3 +12,8 @@ On your host, type in
 ```
 ssh mck@192.168.0.11
 ```
+
+to disconnect, type
+```
+exit
+```
