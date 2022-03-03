@@ -10,7 +10,7 @@ dispatch-conf
 ```
 install the wifi package
 ```
-emerge --ask sys-firmware/raspberrypi-wifi-ucode
+emerge --ask sys-kernel/linux-firmware
 ```
 after a 
 ```
