@@ -64,9 +64,9 @@ wpa_passphrase ssid passphrase >> /etc/wpa_supplicant/wpa_supplicant.conf
 create net.wlan0
 ```
 cd /etc/init.d/
-ln -sv net.lo net.eth0
-rc-service net.eth0 start
-rc-update add net.eth0 default
+ln -sv net.lo net.wlan0
+rc-service net.wlan0 start
+rc-update add net.wlan0 default
 ```
 
 
