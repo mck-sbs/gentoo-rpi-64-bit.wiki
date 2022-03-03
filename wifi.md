@@ -59,7 +59,7 @@ wpa_supplicant_args="-Dnl80211 -iwlan0 -B -c/etc/wpa_supplicant/wpa_supplicant.c
 
 type in your wifi information in the terminal
 ```
-wpa_passphrase '<ssid>' '[passphrase]' >> /etc/wpa_supplicant/wpa_supplicant.conf
+wpa_passphrase ssid passphrase >> /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 create net.wlan0
 ```
