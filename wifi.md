@@ -77,6 +77,5 @@ reboot
 
 
 References:
-https://wiki.gentoo.org/wiki/Network_management_using_DHCPCD
 
 https://wiki.gentoo.org/wiki/Wpa_supplicant
