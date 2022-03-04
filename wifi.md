@@ -28,7 +28,7 @@ Getting wifi working is al little bit tricky. So let's disable eth0 first.
 
 
 ```
-rc-update del ntp-client
+
 rc-update del net.eth0 boot
 ```
 
